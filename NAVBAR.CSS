@@ -1,0 +1,93 @@
+.nav-Link{
+    display: inline-block;
+    background: black;
+    color: #fff;
+    padding: 20px 40px;
+    text-decoration: none;
+}
+.nav-Link:hover{
+    background: gray;
+}
+nav{
+    background: lightgray;
+    padding: 30px;
+    display: flex;
+    justify-content: space-around;
+}
+.nav-Button{
+    background: brown;
+    color: white;
+    padding: 10px 0;
+    width: 100%;
+    border: 2px solid black;
+    display: none;
+}
+    @media(max-width: 600px){
+     nav{
+        background: white;
+        flex-direction: column;
+    }
+    .nav-Link{
+        margin: 10px 0;
+    }
+    .nav-Button{
+        display: inline-block;
+    }
+    .vanish{
+        display: none;
+    }
+}
+.brand-bar {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+    padding: 10px 20px;
+    background-color: lightgray; 
+    color: black;
+}
+
+.brand-logo {
+    width: 150px;
+    height: auto;
+}
+
+.brand-name {
+    font-size: 2rem;
+    font-weight: bold;
+    margin: 0;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.container {
+    margin-top: 10px;
+}
+.brand-bar {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                padding: 10px 20px;
+                background-color: #000;
+                color: #fff;
+            }
+            .brand-logo { width: 50px; height: auto; }
+            .brand-name { font-size: 1.8rem; text-transform: uppercase; margin: 0; }
+
+            /* Estilos para la barra de redes sociales abajo */
+            .footer-socials {
+                position: fixed;
+                bottom: 0;
+                left: 0;
+                width: 100%;
+                display: flex;
+                justify-content: center;
+                gap: 20px;
+                padding: 15px 0;
+                background-color: rgba(0, 0, 0, 0.8); /* Fondo semi-transparente */
+            }
+            .social-icon {
+                width: 40px;
+                height: 40px;
+                transition: transform 0.2s;
+            }
+            .social-icon:hover { transform: scale(1.1); }

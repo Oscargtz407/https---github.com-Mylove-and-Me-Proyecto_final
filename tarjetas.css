@@ -1,0 +1,86 @@
+body{
+    font-family: 'Lato', sans-serif;
+    background: #f4f4f4;
+    margin: 0;
+    padding: 0;
+}
+
+
+h1{
+    text-align: center;
+    font-weight: 300;
+    margin-top: 40px;
+}
+
+
+form{
+    background: #fff;
+    width: 400px;
+    margin: 30px auto;
+    padding: 20px;
+    border-radius: 5px;
+    border: 1px solid #333;
+    box-shadow: 10px 10px 5px #888;
+}
+
+
+label{
+    font-weight: 300;
+    display: block;
+    margin-top: 10px;
+}
+
+
+input{
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border-radius: 3px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+}
+
+
+button{
+    background: blue;
+    color: white;
+    border: none;
+    padding: 10px;
+    width: 100%;
+    margin-top: 15px;
+    border-radius: 3px;
+    cursor: pointer;
+}
+
+button:hover{
+    background: skyblue;
+}
+
+
+.columna{
+    width: 200px;
+    margin: 20px auto;
+    text-align: center;
+}
+
+.btn-precio{
+    background: blue;
+    display: block;
+    padding: 10px;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 3px;
+}
+
+.btn-precio:hover{
+    background: skyblue;
+}
+
+
+@media (max-width:600px){
+
+    form{
+        width: 90%;
+    }
+
+}

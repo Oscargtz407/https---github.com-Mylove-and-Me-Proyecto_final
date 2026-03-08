@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>NAVBAR</title>
+        <link rel="stylesheet" href="NAVBAR.CSS">
+    </head>
+    <body>
+        <header class="brand-bar">
+            <img src="Sun-Logo.png" alt="Logo Izquierda" class="brand-logo">
+            <h1 class="brand-name">Sun-Tattoo</h1>
+            <img src="Sun-Logo.png" alt="Logo Derecha" class="brand-logo">
+        </header>
+        <section class="container flex text-center">
+        <nav>
+            <button class="nav-Button" onclick="action()">Menu</button>
+            <a href="Tatuajes.html" class="nav-Link vanish">Tatuajes</a>
+            <a href="Retoques.html" class="nav-Link vanish">Retoques</a>
+            <a href="Piercings.html" class="nav-Link vanish">Piercings</a>
+            <a href="Diseño-de-tatuajes.html" class="nav-Link vanish">Diseño de tatuajes</a>
+        </nav>
+        </section>
+
+        <footer class="footer-socials">
+            <a href="https://www.instagram.com/its.bxtsa_?igsh=ajh0NG9ndnBvbWJk" target="_blank">
+                <img src="iglogo.png" alt="Instagram" class="social-icon">
+            </a>
+            <a href="https://www.facebook.com/sol.diaz.244519" target="_blank">
+                <img src="flogo.jpg" alt="Facebook" class="social-icon">
+            </a>
+        </footer>
+
+        <script>
+            function action(){
+                console.log('Boton Funcionando')
+                var ancla = document.getElementsByClassName("nav-Link");
+                for (var i = 0; i < ancla.length; i++){
+                    ancla[i].classList.toggle("vanish");
+                }
+            }
+        </script>
+    </body>
+</html>

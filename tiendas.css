@@ -1,0 +1,152 @@
+body{
+    font-family:'Lato', sans-serif;
+    background:#f4f4f4;
+    margin:0;
+}
+
+h1{
+    text-align:center;
+    font-weight:300;
+    margin-top:40px;
+}
+
+.barcode-container{
+    background:#fff;
+    width:400px;
+    margin:30px auto;
+    padding:20px;
+    border-radius:5px;
+    border:1px solid #333;
+    box-shadow:10px 10px 5px #888;
+    text-align:center;
+}
+
+.barcode{
+    display:flex;
+    justify-content:center;
+    margin-top:20px;
+}
+
+.codigo{
+    font-size:20px;
+    margin-top:15px;
+    letter-spacing:4px;
+}
+
+button{
+    background:blue;
+    display:block;
+    padding:10px;
+    color:#fff;
+    border:none;
+    border-radius:3px;
+    margin-top:15px;
+    width:100%;
+    cursor:pointer;
+}
+
+button:hover{
+    background:skyblue;
+}
+
+.columna{
+    width:200px;
+    margin:20px auto;
+    text-align:center;
+}
+
+.btn-precio{
+    background:blue;
+    display:block;
+    padding:10px;
+    color:#fff;
+    text-decoration:none;
+    border-radius:3px;
+}body{
+font-family:'Lato', sans-serif;
+background:#f4f4f4;
+margin:0;
+}
+
+h1{
+text-align:center;
+font-weight:300;
+margin-top:40px;
+}
+
+.barcode-container{
+background:#fff;
+width:420px;
+margin:30px auto;
+padding:25px;
+border-radius:5px;
+border:1px solid #333;
+box-shadow:10px 10px 5px #888;
+text-align:center;
+}
+
+.barcode{
+margin-top:20px;
+overflow:hidden;
+white-space:nowrap;
+}
+
+.codigo{
+font-size:20px;
+margin-top:15px;
+letter-spacing:4px;
+}
+
+button{
+background:blue;
+color:#fff;
+border:none;
+padding:10px;
+width:100%;
+margin-top:15px;
+border-radius:3px;
+cursor:pointer;
+}
+
+button:hover{
+background:skyblue;
+}
+
+.columna{
+width:200px;
+margin:20px auto;
+text-align:center;
+}
+
+.btn-precio{
+background:blue;
+display:block;
+padding:10px;
+color:#fff;
+text-decoration:none;
+border-radius:3px;
+}
+
+.btn-precio:hover{
+background:skyblue;
+}
+
+@media (max-width:600px){
+
+.barcode-container{
+width:90%;
+}
+
+}
+
+.btn-precio:hover{
+    background:skyblue;
+}
+
+@media (max-width:600px){
+
+.barcode-container{
+    width:90%;
+}
+
+}

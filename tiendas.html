@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pagar en tiendas</title>
+
+<link rel="stylesheet" href="tiendas.css">
+
+</head>
+<body>
+
+<h1>Pago en OXXO / 7eleven</h1>
+
+<div class="barcode-container">
+
+<div id="barcode" class="barcode"></div>
+
+<div id="codigo" class="codigo"></div>
+
+<button onclick="generarCodigo()">Generar nuevo código</button>
+
+</div>
+
+<div class="columna">
+<a href="NAVBAR.html" class="btn-precio">Volver al inicio</a>
+</div>
+
+<script>
+
+function generarCodigo(){
+
+let numero="";
+
+for(let i=0;i<12;i++){
+numero += Math.floor(Math.random()*10);
+}
+
+document.getElementById("codigo").innerText = numero;
+
+let barcode = document.getElementById("barcode");
+barcode.innerHTML="";
+
+/* generar muchas barras */
+
+for(let i=0;i<120;i++){
+
+let barra=document.createElement("div");
+
+barra.style.display="inline-block";
+barra.style.height="120px";
+barra.style.marginRight="1px";
+
+/* ancho variable para simular codigo */
+if(Math.random()>0.5){
+barra.style.width="3px";
+}else{
+barra.style.width="1px";
+}
+
+barra.style.background="black";
+
+barcode.appendChild(barra);
+
+}
+
+}
+
+generarCodigo();
+
+</script>
+
+</body>
+</html>
